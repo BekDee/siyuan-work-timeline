@@ -1,0 +1,22 @@
+{
+  "name": "siyuan-work-timeline",
+  "author": "BekDee",
+  "url": "https://github.com/BekDee/siyuan-work-timeline",
+  "version": "1.0.0",
+  "minAppVersion": "3.0.0",
+  "backends": ["all"],
+  "frontends": ["desktop", "desktop-window", "browser-desktop", "browser-mobile"],
+  "displayName": {
+    "default": "TimeFlow",
+    "zh_CN": "时间流"
+  },
+  "description": {
+    "default": "Local-first, zero block-mutation timeline & calendar plugin for SiYuan Note with project/doc-tree rollups, history reviews, one-click archive docs, and MD5 attachment version ledger.",
+    "zh_CN": "本地优先、零改写源块属性的时间轴与日历插件：支持三档视觉分量、热力图、文档树/项目层级汇总、跟随当前文档、历史周月报归档及大附件 MD5 去重与版本档案。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh_CN": "README_zh_CN.md"
+  },
+  "keywords": ["timeline", "calendar", "archive", "version", "reminder", "assets", "workflow"]
+}

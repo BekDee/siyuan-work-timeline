@@ -1,0 +1,31 @@
+Copyright (c) 2026 BekDee. All rights reserved.
+
+TimeFlow (`siyuan-work-timeline`) — Binary Distribution License
+
+1. End-User License
+   You are granted a free, non-exclusive, non-transferable license to download,
+   install, and use the official compiled plugin package (`package.zip`) of
+   TimeFlow within SiYuan Note for personal or internal work use.
+
+2. SiYuan Community Bazaar Redistribution Grant
+   The official SiYuan Community Bazaar (`siyuan-note/bazaar`) and its mirrors
+   are expressly permitted to index, display, cache, and redistribute the
+   compiled `package.zip` package and its public metadata assets (`plugin.json`,
+   `README.md`, `README_zh_CN.md`, `icon.png`, `preview.png`, `CHANGELOG.md`,
+   and this `LICENSE`) strictly for distribution to SiYuan Note users.
+
+3. Reserved Rights
+   All rights in and to the underlying source code, design assets, and future
+   commercial or subscription features are strictly reserved by the copyright
+   holder. Except as expressly permitted above or by applicable mandatory law,
+   you may not copy, modify, decompile, reverse engineer, sublicense, resell,
+   or redistribute derivative works of this plugin without prior written
+   permission from the copyright holder.
+
+4. Disclaimer of Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+   ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
