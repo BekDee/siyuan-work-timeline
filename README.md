@@ -14,6 +14,7 @@ A **local-first, non-intrusive** timeline, calendar, review, and attachment vers
   - Click any entry to open its full document scrolled and highlighted in context;
   - Interactive activity heatmap, Day/Week/Month calendar views, and `.ics` holiday subscriptions;
   - Clean inline text formatting and native document hover previews.
+- **Document history**: Open the current document’s history from the More menu or hover over a document, decision or delivery in the timeline. Compare a saved version with its predecessor, the current document or another version. Filter the list to decisions and deliveries recorded in that document. Previews are read-only text. Available versions depend on SiYuan’s history settings. SiYuan 3.9.0 or later is recommended.
 - **Fast Capture & Flexible Categories**:
   - Built-in Todo, Decision, Idea, and Version roles plus customizable categories, icons, and colors;
   - Quick `/` commands (`/tl`, `/dd`, `/jj`, `/xx`, `/bb`, `/xm`) with natural date parsing and global shortcuts (`⌥⌘T` / `⌥⌘N`);

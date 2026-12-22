@@ -2,7 +2,7 @@
   "name": "siyuan-work-timeline",
   "author": "BekDee",
   "url": "https://github.com/BekDee/siyuan-work-timeline",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "minAppVersion": "3.0.0",
   "backends": ["all"],
   "frontends": ["desktop", "desktop-window", "browser-desktop", "browser-mobile"],
